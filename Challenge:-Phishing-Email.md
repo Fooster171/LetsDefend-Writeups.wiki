@@ -15,14 +15,14 @@ Once the email opens, go to View->Message source(or use Ctrl+U). This will open 
 (PIC 2)
 
 ### Question 1: What is the Return path?
-Answer: bounce@rjttznyzjjzydnillquh.designclub.uk.com
+Answer: bounce@rjttznyzjjzydnillquh[.]designclub[.]uk[.]com
 
 Scrolling through the email, I found the "return-path" field as shown below. The Return-Path field is used for situations like sending an email to large email list. For all the emails that have bounces, those bounced email notifications are directed to the Return-Path instead of the sender's mailbox. This field, when compared to "Reply-To" or "From" fields can indicate that the email you received was part of a mail list.
 (PIC 3)
 
 
 ### Question 2: What is the domain name of the Url in this email?
-Answer: Searching further through the text file, we can see one of the links in the html code referencing "storage.googleapis.com". 
+Answer: Searching further through the text file, we can see one of the links in the html code referencing "storage[.]googleapis[.]com". 
 
 As shown in the picture below, the body section of the raw email shows a link to Google storage. Given that the email is allegedly coming from Paypal, we can start asking questions about why a paypal official email would be providing us a link to a google storage account.
 
