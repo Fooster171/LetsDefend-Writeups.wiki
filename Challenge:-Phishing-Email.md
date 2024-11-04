@@ -53,6 +53,6 @@ The various inconsistencies pointed out in previous questions make a strong case
 
 Taking this IP address to Cisco Talos, I can find out for certain that this IP address has nothing to do with Paypal. From that, I can conclude that this email is definitely a phish. 
 
-
+(PIC8)
 
 
