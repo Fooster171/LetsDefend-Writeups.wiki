@@ -74,3 +74,7 @@ Answer: 012e382049b88808e2d0b26e016dc189f608deea9b6cc993ce24a57c99dd93d1.exe
 For this last question, I kept going down the rabbit hole all the way to the bottom. Since the attacker has elevated permissions using powershell, I decided to use "powershell.exe" as my new filter parameter in order to see if they performed any other actions. Sure enough, if we look through the events, we can see commands run through powershell to contact an attacker's web server to download the highlighted file below. 
 
 (PIC 8)
+
+We can see that the name of the file is a hash. Taking this even further, we can search that hash in Virustotal:
+
+(PIC 9)
