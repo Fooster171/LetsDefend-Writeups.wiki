@@ -85,9 +85,13 @@ Next, here are the artifacts I identified.
 
 ![](https://github.com/Fooster171/LetsDefend-Writeups/blob/d1b085cf1d6c67185f37a424e9f267688a550a94/SOC%20Tickets/SOC138SuspiciousXLS/pic18.png)
 
-Afterwards, I closed the alert as a true positive. Here are the results after submission.
+I wrote up my notes on my investigation.
 
 ![](https://github.com/Fooster171/LetsDefend-Writeups/blob/d1b085cf1d6c67185f37a424e9f267688a550a94/SOC%20Tickets/SOC138SuspiciousXLS/pic19.png)
+
+Afterwards, I closed the alert as a true positive. Here are the results after submission.
+
+![](https://github.com/Fooster171/LetsDefend-Writeups/blob/d1b085cf1d6c67185f37a424e9f267688a550a94/SOC%20Tickets/SOC138SuspiciousXLS/pic20.png)
 
 
 
